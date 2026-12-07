@@ -39,6 +39,12 @@ Hover over the center of the left small circle. You should see the cursor snap t
 Click once and type the Tab button and enter the value dia 12 mm.
 Do the same for the right small circle with dia 12 mm.
 Click Finish Sketch after completing.
+<img width="518" height="567" alt="Screenshot 2026-12-07 211716" src="https://github.com/user-attachments/assets/bddb525c-fc50-4e44-be93-65df13ab09fc" />
+<img width="370" height="467" alt="Screenshot 2026-12-07 211722" src="https://github.com/user-attachments/assets/c863df05-151b-4e55-9810-6ce85e983adf" />
+<img width="616" height="312" alt="Screenshot 2026-12-07 211734" src="https://github.com/user-attachments/assets/2f9e1ae4-ecb2-4939-a1c8-4e6ed16de656" />
+
+
+
 
 STEP-4: Extrude the flange
 
@@ -151,8 +157,12 @@ Check the dia 20 mm hole is going fully through the body.
 Check the counterbore step and the dia 6 mm side hole are visible from the top.
 Check the total length is 100 mm and the total height is 38 mm.
 Save the file.
+<img width="502" height="570" alt="Screenshot 2026-12-07 211729" src="https://github.com/user-attachments/assets/591c3665-c4c7-48fb-9d62-652cf2cdee2e" />
+
 
 STEP-19: Start the drawing
+<img width="503" height="531" alt="Screenshot 2026-12-07 211738" src="https://github.com/user-attachments/assets/d423b980-b664-4584-923d-b347c2a20e60" />
+
 
 Go to File > New Drawing > From Design.
 Choose the standard ISO, sheet size A3 or A4, and scale 1:1.
