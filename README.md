@@ -207,11 +207,11 @@ Click Save to save the drawing.
 Select Export > Export PDF.
 Type the file name ec-4.1 and click Save.
 Open the PDF once and check everything is correct
-## INPUT:
-<img width="1021" height="727" alt="Screenshot 2026-12-05 224503" src="https://github.com/user-attachments/assets/0b8fdb37-5d02-4656-a523-bd571932a4b2" />
+## SKETCHES:
+<img width="1906" height="977" alt="Screenshot 2026-12-05 224258" src="https://github.com/user-attachments/assets/bd66e8fe-8c7a-44e3-9580-c0ae798ebdc8" />
 
 ## OUTPUT:
-<img width="1906" height="977" alt="Screenshot 2026-12-05 224258" src="https://github.com/user-attachments/assets/bd66e8fe-8c7a-44e3-9580-c0ae798ebdc8" />
+<img width="1021" height="727" alt="Screenshot 2026-12-05 224503" src="https://github.com/user-attachments/assets/0b8fdb37-5d02-4656-a523-bd571932a4b2" />
 
 ## RESULT:
 
